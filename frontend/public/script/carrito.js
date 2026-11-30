@@ -321,9 +321,17 @@ const inyectarCarritoUI = () => {
       <i class="fa-solid fa-bag-shopping"></i>
       <span id="carrito-badge" class="carrito-badge" hidden>0</span>
     `;
-    const cta = header.querySelector('.header-cta');
-    if (cta) header.insertBefore(btn, cta);
-    else header.appendChild(btn);
+
+    // Si existe un slot reservado en el HTML, lo reemplazamos (evita reflow)
+    const slot = header.querySelector('.carrito-slot');
+    if (slot) {
+      slot.replaceWith(btn);
+    } else {
+      // Fallback: comportamiento original
+      const cta = header.querySelector('.header-cta');
+      if (cta) header.insertBefore(btn, cta);
+      else header.appendChild(btn);
+    }
   }
 
   // --- Drawer + overlay ---
