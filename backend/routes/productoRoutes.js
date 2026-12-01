@@ -9,7 +9,7 @@ const cacheMiddleware = require('../middlewares/cache');
 // Productos
 // ============================================================
 router.get('/',            cacheMiddleware(60), ProductoController.listar);
-router.get('/destacados',  cacheMiddleware(120), ProductoController.listarDestacados);
+router.get('/destacados', cacheMiddleware(60), ProductoController.listarDestacados);
 router.get('/:id',           ProductoController.obtenerPorId);
 router.get('/:id/detalle',   ProductoController.obtenerConImagenes);   // con galería
 router.post('/',             upload.single('imagen'), ProductoController.crear);
