@@ -419,13 +419,7 @@ const MENSAJES_WSP_PREDEFINIDOS = {
     ``,
     `Quisiera información para cotizar diseños.`,
     ``,
-    `• Tipo de prenda (escolar / trabajo / deportivo):`,
-    `• Cantidad aproximada:`,
-    `• Tallas:`,
-    `• Colores / personalización (escudo, nombres, números):`,
-    `• Fecha deseada de entrega:`,
-    ``,
-    `¿Me pueden asesorar y enviar una cotización? 🙌`
+    `¿Me pueden asesorar sobre el proceso de confección? 🙌`
   ].join('\n'),
 
   // Botón "Contáctanos" de nosotros.html
@@ -444,7 +438,6 @@ const MENSAJES_WSP_PREDEFINIDOS = {
     `Quisiera más información sobre sus diseños. 🙌`
   ].join('\n')
 };
-
 
 // ============================================================
 // 5.2. HANDLER GENÉRICO PARA BOTONES WHATSAPP

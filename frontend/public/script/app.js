@@ -4,7 +4,6 @@
    Adaptado a interfaz 2 multi-página
    Con integración de cotización (window.GissiCarrito)
    Optimizaciones:
-     - Sin delay artificial
      - srcset/sizes en imágenes locales (variantes -sm/-md/-lg)
      - Validación del buscador (min/max + sanitización)
    ============================================================ */
